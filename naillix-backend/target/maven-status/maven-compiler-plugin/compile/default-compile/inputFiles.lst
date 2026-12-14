@@ -1,0 +1,17 @@
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/AuthController.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/Consultation.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/ConsultationController.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/ConsultationRepository.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/HealthController.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/NaillixBackendApplication.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/OtpCode.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/OtpCodeRepository.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/Payment.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/PaymentController.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/PaymentRepository.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/Scan.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/ScanController.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/ScanRepository.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/User.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/UserController.java
+/Users/mostafa/Desktop/naillix-backend/src/main/java/com/naillix/naillix_backend/UserRepository.java
